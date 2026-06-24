@@ -1,0 +1,29 @@
+{
+    "name": "Korvix3D Bridge",
+    "version": "1.0.0",
+    "description": "Export and import 3D assets between Blender and Korvix3D software",
+    "author": "Korvix3D Team",
+    "blender_version": "3.0+",
+    "category": "Import-Export",
+    "location": "View3D > Sidebar > Korvix3D",
+    "doc_url": "https://docs.korvix3d.com/blender-addon",
+    "tracker_url": "https://github.com/korvix3d/blender-addon/issues",
+    "support": "COMMUNITY",
+    "tags": ["export", "import", "bridge", "3d", "korvix"],
+    "icon": "assets/icons/logo-32.png",
+    "dependencies": [
+        "requests"
+    ],
+    "permissions": [
+        "INTERNET",
+        "FILESYSTEM",
+        "NETWORK"
+    ],
+    "api_version": "1.0",
+    "min_blender_version": "3.0.0",
+    "max_blender_version": "5.9.9"
+}
+
+
+
+

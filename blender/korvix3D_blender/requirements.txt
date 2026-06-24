@@ -1,0 +1,6 @@
+# Core dependencies for Korvix3D Blender Add-on
+requests>=2.25.0
+
+# Optional dependencies for enhanced functionality
+# pillow>=8.0.0  # For image processing and preview generation
+# numpy>=1.20.0  # For advanced math operations

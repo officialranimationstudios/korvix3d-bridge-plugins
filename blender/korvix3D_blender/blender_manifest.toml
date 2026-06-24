@@ -1,0 +1,36 @@
+schema_version = "1.0.0"
+
+id = "korvix3d_bridge"
+version = "1.0.0"
+name = "Korvix3D Bridge"
+tagline = "Export and import 3D assets between Blender and Korvix3D"
+maintainer = "Korvix3D Team"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-2.0-or-later"]
+
+wheels = [
+    "./wheels/requests-2.34.2-py3-none-any.whl",
+    "./wheels/urllib3-2.7.0-py3-none-any.whl",
+    "./wheels/charset_normalizer-3.4.7-py3-none-any.whl",
+    "./wheels/certifi-2026.5.20-py3-none-any.whl",
+    "./wheels/idna-3.17-py3-none-any.whl",
+]
+
+[permissions]
+network = "Communicate with Korvix3D desktop app via shared folder"
+files = "Read and write shared folder for asset exchange"
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    "*.pyc",
+    "*.pyo",
+    "build/",
+    "dist/",
+    "tests/",
+    "docs/",
+    "libs/",
+]
